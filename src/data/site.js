@@ -10,7 +10,7 @@ export const SITE = {
   contact: 'https://autophagytools.com/contact-us',
   social: [
     ['Facebook', 'https://www.facebook.com/autophagyfasttrack'],
-    ['Instagram', 'https://www.instagram.com/autophagyfasttract/'],
+    ['Instagram', 'https://www.instagram.com/autophagyfasttrack/'],
     ['X', 'https://x.com/autophagyfast'],
     ['TikTok', 'https://www.tiktok.com/@autophagyfasttrack'],
     ['YouTube', 'https://www.youtube.com/@AutophagyFastTrack'],
