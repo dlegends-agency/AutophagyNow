@@ -18,7 +18,7 @@ export default function Footer() {
           <p className="mt-4 text-sm text-slate-600 dark:text-slate-400">{SITE.tagline}. Made by the team behind Autophagy FastTrack.</p>
         </div>
         <Col title="Categories">{CATEGORIES.map((c) => li(c.name, `/category/${c.slug}`))}</Col>
-        <Col title="Explore">{[li('Blog', '/blog'), li('Free tools', '/tools'), li('Directory', '/directory'), li('Research info', '/research'), li('About', '/about'), li('Contact', null, SITE.contact)]}</Col>
+        <Col title="Explore">{[li('Blog', '/blog'), li('Free tools', '/tools'), li('Directory', '/directory'), li('Research info', '/research'), li('About', '/about'), li('Contact', null, SITE.contact), li('AI summary', null, '/llms.txt')]}</Col>
         <Col title="Follow">{[li('AutophagyTools.com', null, SITE.main), ...SITE.social.map(([n, u]) => li(n, null, u))]}</Col>
       </div>
       <p className="container-x border-t border-slate-200 py-6 text-xs text-slate-500 dark:border-white/10">

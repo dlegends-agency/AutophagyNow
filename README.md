@@ -33,3 +33,9 @@ Create `src/content/<category-slug>/<article-slug>.md` with `title`, `descriptio
 - Internal links are added automatically from the phrase list in `src/lib/links.js`; each article also lists the pages that link to it.
 - Cite a source with `[^key]` in an article, using a key from `src/data/sources.js`.
 - `docs/backlink-plan.md` covers earning links from other websites.
+
+## SEO
+- Set the domain in `src/data/site.js`, or build with `SITE_URL=https://example.com npm run build`. Vercel and Netlify builds pick up their own address.
+- With a domain, the build writes `dist/sitemap.xml`; submit `https://example.com/sitemap.xml` in Google Search Console.
+- `dist/llms.txt` and `dist/llms-full.txt` give AI assistants a plain-text version of the site.
+- The share image is `public/og.png`, rendered from `scripts/og-image.html` with headless Chrome (`--screenshot=public/og.png --window-size=1200,630`).

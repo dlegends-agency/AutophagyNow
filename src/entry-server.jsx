@@ -13,5 +13,5 @@ const bad = ARTICLES.flatMap((a) => a.sources.filter((s) => !SOURCES[s]).map((s)
 const unknown = ARTICLES.filter((a) => !CATEGORIES.some((c) => c.slug === a.category)).map((a) => a.slug)
 if (bad.length || unknown.length) throw new Error(`Unknown sources ${bad} / categories ${unknown}`)
 
-export { ROUTES, SITE }
+export { ROUTES, SITE, SOURCES }
 export const render = (url) => renderToString(<StaticRouter location={url}><App /></StaticRouter>)
