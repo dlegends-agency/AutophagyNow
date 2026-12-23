@@ -4,7 +4,8 @@ import { dirname, join } from 'node:path'
 const { render, ROUTES, SITE, SOURCES } = await import('../dist-ssr/entry-server.js')
 const template = readFileSync('dist/index.html', 'utf8')
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
-const abs = (path) => `${SITE.url}${path}`
+// The host serves pages with a trailing slash, so canonical and sitemap addresses use it to avoid redirects.
+const abs = (path) => `${SITE.url}${/\.\w+$/.test(path) ? path : path.replace(/\/?$/, '/')}`
 
 // Absolute URLs need SITE.url, so URL-based tags are left out until it is set.
 const IMAGE_ALT = `${SITE.name}: guides and free tools on health, fasting and autophagy`

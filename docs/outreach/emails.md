@@ -6,7 +6,7 @@ Nothing here has been sent. Personalise each one, send from your own address, an
 
 Hi [name],
 
-I enjoyed your article on [specific article and one detail from it]. We make a free eating window planner that might help readers of that page: https://YOUR-DOMAIN/tools/eating-window
+I enjoyed your article on [specific article and one detail from it]. We make a free eating window planner that might help readers of that page: https://www.autophagynow.com/tools/eating-window
 
 It needs no sign-up. We also make a fasting app, Autophagy FastTrack, so you know our interest. If it's useful, you're welcome to link to it. No payment or link exchange involved.
 

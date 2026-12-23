@@ -4,7 +4,7 @@ export const SITE = {
   tagline: 'The health, fasting and autophagy directory',
   // Set to the live domain (e.g. 'https://example.com') to get canonical tags and sitemap.xml on build.
   // Set your domain here, or as SITE_URL at build time. Vercel and Netlify addresses are picked up automatically.
-  url: '' || __SITE_URL__,
+  url: __SITE_URL__ || 'https://www.autophagynow.com',
   main: 'https://autophagytools.com',
   googlePlay: 'https://play.google.com/store/apps/details?id=com.digitallegends.autophagyplatform',
   appStore: 'https://apps.apple.com/ph/app/autophagy-fasting-tracker/id6747587753',
