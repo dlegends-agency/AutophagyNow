@@ -10,6 +10,21 @@ import { NotFound } from './Other'
 
 export const formatDate = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { dateStyle: 'medium', timeZone: 'UTC' })
 
+// Makes it easy for other sites to credit a page, which is how outside backlinks are earned.
+function LinkToThis({ article }) {
+  const [copied, setCopied] = useState(false)
+  const copy = () => {
+    const url = `${SITE.url || window.location.origin}/blog/${article.slug}`
+    navigator.clipboard.writeText(`<a href="${url}">${article.title}</a> (${SITE.name})`).then(() => setCopied(true), () => {})
+  }
+  return (
+    <section className="card mt-12 flex flex-wrap items-center justify-between gap-4 p-5">
+      <p className="text-sm">Found this useful? Cite or link to it on your site.</p>
+      <button type="button" onClick={copy} className="btn border border-violet-300 text-violet-700 dark:text-violet-300">{copied ? 'Copied' : 'Copy link'}</button>
+    </section>
+  )
+}
+
 export default function Article() {
   const { slug } = useParams()
   const { scrollYProgress } = useScroll()
@@ -41,6 +56,15 @@ export default function Article() {
           <Cover category={article.category} className="group mt-8 h-56 rounded-3xl sm:h-72" />
           {body ? <div className="prose-article" dangerouslySetInnerHTML={{ __html: body.html }} />
             : <p className="mt-10 text-slate-500">{failed === slug ? 'This article could not be loaded. Please refresh the page.' : 'Loading…'}</p>}
+          {article.backlinks.length > 0 && (
+            <section className="mt-12">
+              <h2 className="mb-3 text-lg font-bold">Articles that link here</h2>
+              <ul className="flex flex-wrap gap-2 text-sm">
+                {article.backlinks.slice(0, 12).map((s) => <li key={s}><Link className="block rounded-full border border-slate-200 px-3 py-1.5 hover:border-violet-400 hover:text-violet-600 dark:border-white/10" to={`/blog/${s}`}>{ARTICLES.find((a) => a.slug === s).title}</Link></li>)}
+              </ul>
+            </section>
+          )}
+          <LinkToThis article={article} />
           {article.sources.length > 0 && (
             <section className="mt-12">
               <h2 className="mb-3 text-lg font-bold">Sources and further reading</h2>

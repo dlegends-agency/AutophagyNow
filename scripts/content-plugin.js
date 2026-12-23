@@ -1,6 +1,8 @@
 // Exposes article metadata as `virtual:articles`, so article bodies stay out of the main bundle.
 import { readdirSync, readFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
+import { marked } from 'marked'
+import { LINKS, linkify } from '../src/lib/links.js'
 
 const DIR = resolve('src/content')
 
@@ -23,18 +25,23 @@ export function metaDescription(description, body) {
 
 function readAll() {
   const seen = new Set()
-  return readdirSync(DIR, { recursive: true }).filter((f) => f.endsWith('.md')).sort().map((f) => {
+  const links = new Map()
+  const articles = readdirSync(DIR, { recursive: true }).filter((f) => f.endsWith('.md')).sort().map((f) => {
     const [category, name] = f.split(/[\\/]/)
     const slug = name.replace(/\.md$/, '')
     if (seen.has(slug)) throw new Error(`Duplicate slug: ${slug}`)
     seen.add(slug)
     const { meta, body } = parse(readFileSync(join(DIR, f), 'utf8'), f)
+    links.set(slug, [...linkify(marked.parse(body), slug).matchAll(/href="\/blog\/([\w-]+)"/g)].map((m) => m[1]))
     return {
       slug, category, title: meta.title, excerpt: meta.description, seo: metaDescription(meta.description, body), updated: meta.updated,
       sources: [...new Set([...[...body.matchAll(/\[\^([\w-]+)\]/g)].map((m) => m[1]), ...(meta.sources?.split(/\s+/) ?? [])])], trending: meta.trending === 'true', guide: meta.guide === 'true',
       minutes: Math.max(1, Math.ceil(body.replace(/\[\^[\w-]+\]/g, '').split(/\s+/).length / 200)),
     }
   })
+  for (const [, target] of LINKS) if (!seen.has(target)) throw new Error(`Unknown link target: ${target}`)
+  // Backlinks: the articles whose text links here.
+  return articles.map((a) => ({ ...a, backlinks: articles.filter((b) => links.get(b.slug).includes(a.slug)).map((b) => b.slug) }))
 }
 
 export default function content() {

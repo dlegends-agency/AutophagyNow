@@ -8,6 +8,6 @@ sources: mp-ageing
 ## Vaccines
 Ask which are recommended at your age.
 ## Screening
-Attend invitations and ask what they detect.
+Attend invitations and ask what they detect.[^mp-ageing]
 ## Records
 Keep a simple list with dates.

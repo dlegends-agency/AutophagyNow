@@ -22,7 +22,7 @@ Note the situation and feeling when urges arrive: boredom, stress, loneliness or
 
 ## When to get help
 
-Repeated binges, purging or distress need professional support. Fasting is not advisable then.
+Repeated binges, purging or distress need professional support.[^mp-eating-disorders] Fasting is not advisable then.
 
 ## Common questions
 

@@ -15,7 +15,7 @@ Age and genes matter, but daily habits and medical care matter too.
 - Blood pressure and diabetes care
 - Good sleep
 - Hearing and vision checks
-- Learning and social contact
+- Learning and social contact[^mp-ageing]
 - Not smoking
 
 ## Claims to question

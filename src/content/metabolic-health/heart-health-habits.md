@@ -7,7 +7,7 @@ sources: who-activity who-diet
 
 ## Checklist
 - Be active most days
-- Eat fruit, vegetables and whole grains
+- Eat fruit, vegetables and whole grains[^who-diet]
 - Limit salt and saturated fat
 - Do not smoke
 - Know your blood pressure

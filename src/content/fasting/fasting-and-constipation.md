@@ -8,6 +8,6 @@ sources: mp-fiber
 ## Causes
 Less food, less fibre and less fluid.
 ## Help
-Add fibre gradually, drink and walk.
+Add fibre gradually, drink and walk.[^mp-fiber]
 ## See a doctor
 For blood, severe pain, weight loss or a lasting change in habit.

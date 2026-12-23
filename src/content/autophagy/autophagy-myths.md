@@ -2,7 +2,7 @@
 title: Autophagy Myths: What Social Media Gets Wrong
 description: Separating cell biology from marketing.
 updated: 2026-12-23
-sources: mizushima
+sources: mizushima nobel
 ---
 
 ## “It starts at exactly 16 hours”
@@ -19,7 +19,7 @@ Be sceptical of products claiming to switch on autophagy. Laboratory findings of
 
 ## “Autophagy removes toxins”
 
-Autophagy recycles components inside cells. Removing most drugs, alcohol and metabolic waste is the work of the liver, kidneys, lungs and gut. "Detox" programmes that borrow the language of autophagy are not supported by that biology.
+Autophagy recycles components inside cells.[^nobel] Removing most drugs, alcohol and metabolic waste is the work of the liver, kidneys, lungs and gut. "Detox" programmes that borrow the language of autophagy are not supported by that biology.
 
 ## “It will tighten loose skin”
 

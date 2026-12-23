@@ -6,7 +6,7 @@ sources: who-activity
 ---
 
 ## Activity
-Digging and carrying count as physical activity.
+Digging and carrying count as physical activity.[^who-activity]
 ## Mood
 Time outdoors and visible progress can be satisfying.
 ## Safety

@@ -28,3 +28,8 @@ A new tool with its own page also needs a route in `src/App.jsx`.
 ## Adding articles
 
 Create `src/content/<category-slug>/<article-slug>.md` with `title`, `description`, `updated` and optionally `sources`, `trending`, `guide` frontmatter. Source keys are defined in `src/data/sources.js`. Sitemap, pagination, search and menus update on build.
+
+## Links and citations
+- Internal links are added automatically from the phrase list in `src/lib/links.js`; each article also lists the pages that link to it.
+- Cite a source with `[^key]` in an article, using a key from `src/data/sources.js`.
+- `docs/backlink-plan.md` covers earning links from other websites.

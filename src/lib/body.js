@@ -1,4 +1,5 @@
 import { marked } from 'marked'
+import { linkify } from './links'
 
 const files = import.meta.glob('../content/*/*.md', { query: '?raw', import: 'default' })
 const cache = new Map()
@@ -7,7 +8,7 @@ const key = (a) => `../content/${a.category}/${a.slug}.md`
 
 export function register(article, raw) {
   const toc = []
-  const html = marked.parse(raw.replace(/^---\n[\s\S]*?\n---\n/, ''))
+  const html = linkify(marked.parse(raw.replace(/^---\n[\s\S]*?\n---\n/, '')), article.slug)
     .replace(/\[\^([\w-]+)\]/g, (_, k) => {
       const n = article.sources.indexOf(k) + 1
       return `<sup class="cite"><a href="#source-${n}" aria-label="Source ${n}">[${n}]</a></sup>`

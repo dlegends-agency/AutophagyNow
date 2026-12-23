@@ -6,7 +6,7 @@ sources: mp-sleep
 ---
 
 ## Cycles
-Sleep moves between lighter, deep and dreaming stages several times.
+Sleep moves between lighter, deep and dreaming stages several times.[^mp-sleep]
 ## Why duration matters
 Cutting the night short removes part of the sequence.
 ## Trackers

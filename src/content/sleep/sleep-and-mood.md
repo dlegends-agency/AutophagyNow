@@ -6,7 +6,7 @@ sources: mp-sleep
 ---
 
 ## Link
-Short nights can make irritability and low mood more likely.
+Short nights can make irritability and low mood more likely.[^mp-sleep]
 ## Support
 Regular timing, daylight and activity.
 ## Help

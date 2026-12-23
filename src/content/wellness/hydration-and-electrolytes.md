@@ -13,7 +13,7 @@ A meaningful share of daily water normally comes from food, so you may need to d
 
 - Headache
 - Dizziness on standing
-- Dark urine
+- Dark urine[^mp-dehydration]
 - Muscle cramps
 
 ## Electrolytes

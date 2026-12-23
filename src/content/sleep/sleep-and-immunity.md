@@ -6,7 +6,7 @@ sources: mp-sleep
 ---
 
 ## Role
-Sleep supports normal immune function.
+Sleep supports normal immune function.[^mp-sleep]
 ## Illness
 Allow extra rest when unwell.
 ## Not fasting time
