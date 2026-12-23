@@ -12,6 +12,15 @@ export function parse(raw, file) {
   return { meta, body: match[2] }
 }
 
+// Search snippets need more than a one-line summary, so extend it with the article's opening text.
+export function metaDescription(description, body) {
+  if (description.length >= 110) return description
+  const opening = body.replace(/\[\^[\w-]+\]/g, '').split('\n').filter((l) => l.trim() && !l.startsWith('#'))
+    .join(' ').replace(/^- | - /g, ' ').replace(/\*\*/g, '').replace(/\s+/g, ' ').trim()
+  const full = `${description} ${opening}`
+  return full.length <= 158 ? full : `${full.slice(0, 157).replace(/\s+\S*$/, '').replace(/[,;:.]$/, '')}…`
+}
+
 function readAll() {
   const seen = new Set()
   return readdirSync(DIR, { recursive: true }).filter((f) => f.endsWith('.md')).sort().map((f) => {
@@ -21,7 +30,7 @@ function readAll() {
     seen.add(slug)
     const { meta, body } = parse(readFileSync(join(DIR, f), 'utf8'), f)
     return {
-      slug, category, title: meta.title, excerpt: meta.description, updated: meta.updated,
+      slug, category, title: meta.title, excerpt: meta.description, seo: metaDescription(meta.description, body), updated: meta.updated,
       sources: [...new Set([...[...body.matchAll(/\[\^([\w-]+)\]/g)].map((m) => m[1]), ...(meta.sources?.split(/\s+/) ?? [])])], trending: meta.trending === 'true', guide: meta.guide === 'true',
       minutes: Math.max(1, Math.ceil(body.replace(/\[\^[\w-]+\]/g, '').split(/\s+/).length / 200)),
     }

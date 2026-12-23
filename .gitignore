@@ -4,3 +4,4 @@ dist-ssr
 .env
 .claude/settings.local.json
 .DS_Store
+content-audit.csv

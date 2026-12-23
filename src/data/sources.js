@@ -1,6 +1,20 @@
 // Cite a source in an article's frontmatter by its key: `sources: nobel mizushima`.
 const s = (title, url) => ({ title, url })
 export const SOURCES = {
+  'mp-insomnia': s('MedlinePlus: Insomnia', 'https://medlineplus.gov/insomnia.html'),
+  'mp-apnoea': s('MedlinePlus: Sleep apnea', 'https://medlineplus.gov/sleepapnea.html'),
+  'mp-rls': s('MedlinePlus: Restless legs', 'https://medlineplus.gov/restlesslegs.html'),
+  'mp-triglycerides': s('MedlinePlus: Triglycerides', 'https://medlineplus.gov/triglycerides.html'),
+  'mp-metsyn': s('MedlinePlus: Metabolic syndrome', 'https://medlineplus.gov/metabolicsyndrome.html'),
+  'mp-sld': s('MedlinePlus: Steatotic (fatty) liver disease', 'https://medlineplus.gov/fattyliverdisease.html'),
+  'mp-gout': s('MedlinePlus: Gout', 'https://medlineplus.gov/gout.html'),
+  'mp-gallbladder': s('MedlinePlus: Gallstones', 'https://medlineplus.gov/gallstones.html'),
+  'mp-migraine': s('MedlinePlus: Migraine', 'https://medlineplus.gov/migraine.html'),
+  'mp-gerd': s('MedlinePlus: GERD (reflux disease)', 'https://medlineplus.gov/gerd.html'),
+  'mp-iron': s('MedlinePlus: Iron', 'https://medlineplus.gov/iron.html'),
+  'mp-calcium': s('MedlinePlus: Calcium', 'https://medlineplus.gov/calcium.html'),
+  'mp-magnesium': s('MedlinePlus: Magnesium in diet', 'https://medlineplus.gov/ency/article/002423.htm'),
+  'mp-falls': s('MedlinePlus: Falls', 'https://medlineplus.gov/falls.html'),
   'harvie': s('Harvie et al. Intermittent or continuous energy restriction in young overweight women. Int J Obesity, 2011', 'https://doi.org/10.1038/ijo.2010.171'),
   'dpp': s('Diabetes Prevention Program Research Group. Lifestyle intervention or metformin. NEJM, 2002', 'https://doi.org/10.1056/NEJMoa012512'),
   'dash': s('Appel et al. A clinical trial of dietary patterns on blood pressure (DASH). NEJM, 1997', 'https://doi.org/10.1056/NEJM199704173361601'),

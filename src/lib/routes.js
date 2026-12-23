@@ -15,7 +15,7 @@ export const ROUTES = [
   { path: '/', title: `${SITE.name} — Health, Fasting & Autophagy Directory`, description: 'Guides, articles, free tools and trusted resources on health, fasting and autophagy.' },
   ...listing('/blog', 'Blog: Fasting & Autophagy Articles', 'Browse fasting, autophagy, nutrition and wellness articles by category.', ARTICLES.length),
   ...CATEGORIES.flatMap((c) => listing(`/category/${c.slug}`, `${c.name} Articles`, c.blurb, byCategory(c.slug).length)),
-  ...ARTICLES.map((a) => page(`/blog/${a.slug}`, a.title, a.excerpt, { article: a })),
+  ...ARTICLES.map((a) => page(`/blog/${a.slug}`, a.title, a.seo, { article: a })),
   page('/tools', 'Free Health & Fasting Tools', 'Free fasting timer, calculators, planners and apps.'),
   ...TOOLS.filter((t) => t.to).map((t) => page(t.to, t.name, t.desc)),
   page('/directory', 'Health Directory: All Articles', 'Every article on health, fasting, autophagy, nutrition, sleep and exercise.'),

@@ -19,7 +19,7 @@ const head = ({ path, title, description, article }) => {
   if (article) {
     const org = { '@type': 'Organization', name: SITE.name, ...(SITE.url && { url: SITE.url }) }
     const data = [{
-      '@context': 'https://schema.org', '@type': 'Article', headline: article.title, description: article.excerpt,
+      '@context': 'https://schema.org', '@type': 'Article', headline: article.title, description: article.seo,
       dateModified: article.updated, author: org, publisher: org, ...(SITE.url && { mainEntityOfPage: abs(path) }),
     }]
     if (SITE.url) data.push({
