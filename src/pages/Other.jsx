@@ -5,15 +5,15 @@ import { DIRECTORY } from '../data/directory'
 import { SITE } from '../data/site'
 import { PageHero, Reveal, Spotlight } from '../components/ui'
 
-export function Directory() {
+export function Research() {
   const [type, setType] = useState('All')
   const [q, setQ] = useState('')
   const types = ['All', ...new Set(DIRECTORY.map((d) => d.type))]
   const shown = DIRECTORY.filter((d) => (type === 'All' || d.type === type) && `${d.name} ${d.desc}`.toLowerCase().includes(q.toLowerCase()))
   return (
     <>
-      <PageHero eyebrow="Health directory" title="Trusted places to learn more" text="Research databases, public health information, nutrition data and support organisations. External listings are not endorsements of this site.">
-        <input className="field mt-8 max-w-lg" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search the directory…" aria-label="Search the directory" />
+      <PageHero eyebrow="Research info" title="Trusted places to learn more" text="Research databases, public health information, nutrition data and support organisations. External listings are not endorsements of this site.">
+        <input className="field mt-8 max-w-lg" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search resources…" aria-label="Search resources" />
         <div className="mt-4 flex flex-wrap gap-2">
           {types.map((t) => <button key={t} onClick={() => setType(t)} aria-pressed={t === type} className={`btn !px-4 !py-2 ${t === type ? 'btn-primary' : 'btn-ghost'}`}>{t}</button>)}
         </div>

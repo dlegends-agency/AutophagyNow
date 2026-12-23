@@ -63,6 +63,7 @@ const LINKS = [
   { to: '/blog', label: 'Blog', menu: BlogMenu, width: 'w-[60rem]' },
   { to: '/tools', label: 'Free Tools', menu: ToolsMenu, width: 'w-[34rem]' },
   { to: '/directory', label: 'Directory' },
+  { to: '/research', label: 'Research Info' },
   { to: '/about', label: 'About' },
 ]
 

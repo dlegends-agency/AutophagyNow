@@ -10,7 +10,8 @@ import { Blog, Category } from './pages/Blog'
 import Article from './pages/Article'
 import Tools from './pages/Tools'
 import { BmiCalculator, EatingWindow, FastingTimer } from './pages/ToolPages'
-import { About, Directory, NotFound } from './pages/Other'
+import { About, NotFound, Research } from './pages/Other'
+import Directory from './pages/Directory'
 
 export default function App() {
   const { pathname } = useLocation()
@@ -52,6 +53,7 @@ export default function App() {
           <Route path="/tools/eating-window" element={<EatingWindow />} />
           <Route path="/tools/bmi-calculator" element={<BmiCalculator />} />
           <Route path="/directory" element={<Directory />} />
+          <Route path="/research" element={<Research />} />
           <Route path="/about" element={<About />} />
           <Route path="*" element={<NotFound />} />
         </Routes>

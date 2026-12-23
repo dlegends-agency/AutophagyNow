@@ -44,7 +44,7 @@ export default function Home({ onSearch }) {
           ))}
           <Reveal delay={0.35} className="col-span-2 lg:col-span-4">
             <Link to="/directory" className="flex h-full flex-col justify-end rounded-3xl bg-linear-to-br from-violet-600 to-pink-500 p-5 text-white transition hover:-translate-y-1">
-              <h3 className="font-bold">Health directory</h3><p className="text-sm text-white/80">Trusted places to learn more →</p>
+              <h3 className="font-bold">Health directory</h3><p className="text-sm text-white/80">Browse every article →</p>
             </Link>
           </Reveal>
         </div>

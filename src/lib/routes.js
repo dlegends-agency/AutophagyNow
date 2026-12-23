@@ -18,6 +18,7 @@ export const ROUTES = [
   ...ARTICLES.map((a) => page(`/blog/${a.slug}`, a.title, a.excerpt, { article: a })),
   page('/tools', 'Free Health & Fasting Tools', 'Free fasting timer, calculators, planners and apps.'),
   ...TOOLS.filter((t) => t.to).map((t) => page(t.to, t.name, t.desc)),
-  page('/directory', 'Health Directory', 'Trusted research, nutrition and support resources.'),
+  page('/directory', 'Health Directory: All Articles', 'Every article on health, fasting, autophagy, nutrition, sleep and exercise.'),
+  page('/research', 'Research Info', 'Trusted research, nutrition and support resources.'),
   page('/about', 'About & Editorial Policy', `What ${SITE.name} is and how we write and source articles.`),
 ]

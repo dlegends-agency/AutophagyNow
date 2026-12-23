@@ -15,7 +15,7 @@ npm run build    # production build in dist/, one HTML file per page
 | Name, domain, app and social links, categories | `src/data/site.js` |
 | Articles (`trending` and `guide` flags control the menus) | `src/content/` |
 | Free tools and apps | `src/data/tools.js` |
-| Directory listings | `src/data/directory.js` |
+| Research Info listings | `src/data/directory.js` |
 
 A new tool with its own page also needs a route in `src/App.jsx`.
 
